@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_status">Стан</string>
+    <string name="nav_history">Історія</string>
+    <string name="nav_settings">Параметри</string>
+
+    <string name="state_off_title">Спостереження вимкнено</string>
+    <string name="state_off_text">Увімкніть його, і застосунок стежитиме за GPS у фоні та подасть сигнал тривоги, коли позицію підмінять.</string>
+    <string name="state_ok_title">GPS виглядає справним</string>
+    <string name="state_ok_text">Жодна перевірка не заперечує.</string>
+    <string name="state_spoofed_title">Виявлено підміну GPS</string>
+    <string name="state_nofix_title">Немає позиції GPS</string>
+    <string name="state_nofix_text">Приймач не дає позиції: у приміщенні, щойно ввімкнений або заглушений.</string>
+    <string name="state_location_off_title">Геолокацію вимкнено</string>
+    <string name="state_location_off_text">Застосунок не бачить GPS, доки геолокацію не ввімкнено.</string>
+    <string name="state_mocked_title">Інший застосунок підставляє GPS</string>
+    <string name="state_mocked_text">Позиція надходить від застосунку фіктивного розташування, а цей смартфон не пропускає власні дані приймача, тож справжній GPS перевірити неможливо.</string>
+    <string name="state_via_nmea">Інший застосунок підставляє GPS; перевірка читає власні повідомлення приймача.</string>
+    <string name="state_since">Від %1$s</string>
+    <string name="monitor_switch">Стежити за GPS</string>
+    <string name="btn_silence">Вимкнути звук</string>
+    <string name="btn_trust">GPS зараз правильний</string>
+    <string name="trust_hint">Хибна тривога? Скажіть застосунку, що GPS правильний: подію буде закрито як хибну тривогу, а поточна позиція стане опорною.</string>
+    <string name="btn_open_maps">Відкрити на карті</string>
+    <string name="no_maps_app">Немає застосунку карт, щоб це відкрити.</string>
+
+    <string name="card_gps">GPS</string>
+    <string name="row_position">Позиція</string>
+    <string name="row_accuracy">Точність</string>
+    <string name="row_fix_age">Вік позиції</string>
+    <string name="row_speed">Швидкість</string>
+    <string name="card_trusted">Остання довірена позиція</string>
+    <string name="row_trusted_age">Довірена</string>
+    <string name="val_plus_minus">±%1$s</string>
+    <string name="val_ago">%1$s тому</string>
+    <string name="val_kmh">%1$s км/год</string>
+    <string name="unit_s">%1$s с</string>
+    <string name="unit_min_s">%1$s хв %2$s с</string>
+    <string name="unit_h_min">%1$s год %2$s хв</string>
+    <string name="dist_km">%1$s км</string>
+    <string name="dist_m">%1$s м</string>
+
+    <string name="reason_teleport">Позиція стрибнула на %1$s за %2$s</string>
+    <string name="reason_teleport_plain">Позиція стрибнула неможливо далеко</string>
+    <string name="reason_decoy">Позиція у відомій зоні підміни: %1$s</string>
+    <string name="reason_time_jump">Час GPS стрибнув на %1$s</string>
+    <string name="reason_clock_ahead">Час GPS на %1$s попереду годинника смартфона</string>
+    <string name="reason_clock_behind">Час GPS на %1$s позаду годинника смартфона</string>
+    <string name="zone_lima">Ліма, Перу</string>
+
+    <string name="ch_monitor">Спостереження</string>
+    <string name="ch_alarm">Тривога підміни</string>
+    <string name="ch_events">Підміна закінчилася</string>
+    <string name="notif_monitor_text">GNSS Spoof Detector стежить за GPS</string>
+    <string name="notif_stop">Зупинити</string>
+    <string name="notif_silence">Вимкнути звук</string>
+    <string name="notif_trust">GPS правильний</string>
+    <string name="notif_ended_title">Підміна GPS закінчилася</string>
+    <string name="notif_ended_text">Тривала %1$s</string>
+    <string name="test_title">Перевірка тривоги</string>
+    <string name="test_text">Так виглядає і звучить тривога про підміну.</string>
+    <string name="btn_stop_test">Зупинити</string>
+
+    <string name="alarm_title">ПІДМІНА GPS</string>
+    <string name="alarm_subtitle">Не довіряйте позиції, яку показує цей смартфон.</string>
+    <string name="btn_open_app">Відкрити GNSS Spoof Detector</string>
+
+    <string name="perm_location_title">У дозволі на геолокацію відмовлено</string>
+    <string name="perm_location_text">Щоб перевіряти GPS, застосунку потрібне точне розташування. Дозвольте його в параметрах застосунку.</string>
+    <string name="perm_notif_title">Сповіщення вимкнено</string>
+    <string name="perm_notif_text">Без сповіщень тривога не з\'явиться, поки застосунок у фоні.</string>
+    <string name="perm_fsi_title">Повноекранну тривогу не дозволено</string>
+    <string name="perm_fsi_text">Дозвольте повноекранні сповіщення, щоб тривога з\'являлася поверх екрана блокування.</string>
+    <string name="btn_allow">Дозволити</string>
+    <string name="btn_open_settings">Відкрити параметри</string>
+
+    <string name="history_empty">Підміни ще не виявлено</string>
+    <string name="history_empty_hint">Події з\'являються тут, коли спрацьовує тривога.</string>
+    <plurals name="history_count">
+        <item quantity="one">%1$d подія</item>
+        <item quantity="few">%1$d події</item>
+        <item quantity="many">%1$d подій</item>
+        <item quantity="other">%1$d події</item>
+    </plurals>
+    <string name="history_ongoing">триває</string>
+    <string name="history_lasted">тривала %1$s</string>
+    <string name="history_false_alarm">Позначено як хибну тривогу</string>
+    <string name="history_silenced">Звук вимкнено через %1$s</string>
+    <string name="btn_delete">Видалити</string>
+    <string name="btn_clear">Очистити</string>
+    <string name="btn_share">Поділитися</string>
+    <string name="clear_confirm_title">Очистити історію?</string>
+    <string name="clear_confirm_text">Усі записані події буде видалено. Це неможливо скасувати.</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="share_title">Історія GNSS Spoof Detector</string>
+
+    <string name="set_checks">Перевірки</string>
+    <string name="set_rule_teleport">Телепорт</string>
+    <string name="set_rule_teleport_hint">Позиція стрибає далі, ніж можливо проїхати: швидше за 360 км/год або швидше за авіалайнер після довгої перерви.</string>
+    <string name="set_rule_decoy">Відомі зони підміни</string>
+    <string name="set_rule_decoy_hint">Позиція там, куди підміна відправляє приймачі: Ліма, Перу. Вимкніть, якщо ви справді там.</string>
+    <string name="set_rule_time">Час GPS</string>
+    <string name="set_rule_time_hint">Час приймача стрибає або відрізняється від годинника смартфона більш ніж на 10 хвилин.</string>
+    <string name="set_alarm">Тривога</string>
+    <string name="set_sound">Звук</string>
+    <string name="set_sound_hint">Мелодія будильника смартфона на гучності будильника, також у беззвучному режимі.</string>
+    <string name="set_vibrate">Вібрація</string>
+    <string name="set_silence_after">Припиняти дзвонити через</string>
+    <string name="opt_min">%1$d хв</string>
+    <string name="opt_never">Ніколи</string>
+    <string name="set_test">Перевірити тривогу</string>
+    <string name="set_test_hint">Увімкніть спостереження, щоб перевірити тривогу.</string>
+    <string name="set_monitoring">Спостереження</string>
+    <string name="set_interval">Перевіряти GPS кожні</string>
+    <string name="opt_s">%1$d с</string>
+    <string name="set_interval_hint">Довший інтервал заощаджує заряд; тривога тоді надходить пізніше.</string>
+    <string name="set_about">Про застосунок</string>
+    <string name="about_version">Версія %1$s</string>
+    <string name="about_privacy">Застосунок працює лише з приймачем GPS: без інтернету й без мобільної мережі. Він не має дозволу на інтернет і ніколи не зберігає позицію: в історії лише час, причини та відстані стрибків.</string>
+    <string name="about_license">Вільне програмне забезпечення за ліцензією GPL-3.0. Перевірки взято зі Star Nav.</string>
+</resources>

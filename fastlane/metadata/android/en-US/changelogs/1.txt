@@ -1,0 +1,1 @@
+First release: background monitoring of the GPS, three checks (teleport, known decoy areas, GPS time), a loud alarm over the lock screen and a history of detections. No internet permission; no position is ever stored.

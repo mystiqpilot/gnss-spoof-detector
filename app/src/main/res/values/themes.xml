@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme, light look; values-night has the dark one. `background` equals the Compose background of the same look (ui/Theme.kt). -->
+    <style name="Theme.GnssSpoofDetector" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <color name="background">#FFF9F9F7</color>
+    <!-- Launcher icon artwork: the same in both looks. -->
+    <color name="icon_background">#FFB3261E</color>
+</resources>

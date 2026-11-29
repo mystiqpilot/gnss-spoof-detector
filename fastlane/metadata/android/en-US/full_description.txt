@@ -1,0 +1,17 @@
+When GNSS is spoofed, a phone's GPS jumps to another place, often to another continent (Lima, Peru is a common one), and every navigation app follows it without a word. GNSS Spoof Detector watches the receiver in the background and sounds an alarm when the position jumps farther than anything could have travelled.
+
+What it does
+• Three checks, each with a switch: Teleport (the position jumps faster than 360 km/h, or faster than an airliner after a long gap), Known decoy areas (Lima, Peru) and GPS time (the receiver's time jumps, or is more than 10 minutes off the phone clock).
+• A loud alarm: the phone's alarm tone at alarm volume, also in silent mode, vibration and a full-screen alarm over the lock screen.
+• "GPS is right now" closes a false alarm and makes the current position the reference.
+• A history of detections: start, duration, the checks that objected and the jump distance. It can be shared as text.
+• Next to a mock location app, the checks read the receiver's own NMEA sentences, on phones that let them through.
+• Light and dark theme, English and Ukrainian.
+
+Privacy
+The app works from the GPS receiver alone: no internet, no mobile network. It has no internet permission, so nothing can leave the phone. Positions are held in memory only and never stored: the history keeps times, checks and jump distances, no coordinates.
+
+Limits
+Use it as an aid, not as proof that the GPS is right. A spoofer that drags the position away slowly is not detected, and jamming (no position at all) raises no alarm.
+
+Free software under GPL-3.0-or-later. Source code: https://github.com/mystiqpilot/gnss-spoof-detector

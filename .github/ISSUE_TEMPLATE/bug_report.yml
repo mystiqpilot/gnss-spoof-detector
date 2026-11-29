@@ -1,0 +1,35 @@
+name: Bug report
+description: Something does not work as expected, or an alarm was missed or false
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post real coordinates or screenshots that show a real position. Distances,
+        durations and the texts of the History page are enough.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → About
+      placeholder: "GNSS Spoof Detector 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model and Android version
+    validations:
+      required: true
+  - type: textarea
+    id: history
+    attributes:
+      label: What the History page shows for the event
+      description: History → Share gives it as text (no coordinates)
+      render: text

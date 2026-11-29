@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+# release signing: never commit
+keystore.properties
+*.jks
+*.keystore
+
+# local AI-agent instructions, kept out of the repository
+CLAUDE.md
+.claude/

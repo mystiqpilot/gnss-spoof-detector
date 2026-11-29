@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">GNSS Spoof Detector</string>
+
+    <string name="nav_status">Status</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- State card -->
+    <string name="state_off_title">Monitoring is off</string>
+    <string name="state_off_text">Switch it on and the app watches the GPS in the background and sounds an alarm when the position is spoofed.</string>
+    <string name="state_ok_title">GPS looks right</string>
+    <string name="state_ok_text">No check objects.</string>
+    <string name="state_spoofed_title">GPS spoofing detected</string>
+    <string name="state_nofix_title">No GPS fix</string>
+    <string name="state_nofix_text">The receiver gives no position: indoors, just started, or jammed.</string>
+    <string name="state_location_off_title">Location is switched off</string>
+    <string name="state_location_off_text">The app cannot see the GPS until location is on.</string>
+    <string name="state_mocked_title">Another app replaces the GPS</string>
+    <string name="state_mocked_text">The position comes from a mock location app and this phone does not let the receiver\'s own data through, so the real GPS cannot be checked.</string>
+    <string name="state_via_nmea">Another app mocks the GPS; the check reads the receiver\'s own sentences.</string>
+    <string name="state_since">Since %1$s</string>
+    <string name="monitor_switch">Monitor GPS</string>
+    <string name="btn_silence">Silence alarm</string>
+    <string name="btn_trust">GPS is right now</string>
+    <string name="trust_hint">A false alarm? Tell the app the GPS is right: the event is closed as a false alarm and the current position becomes the reference.</string>
+    <string name="btn_open_maps">Open in maps</string>
+    <string name="no_maps_app">No maps app to open it with.</string>
+
+    <!-- Details -->
+    <string name="card_gps">GPS</string>
+    <string name="row_position">Position</string>
+    <string name="row_accuracy">Accuracy</string>
+    <string name="row_fix_age">Fix age</string>
+    <string name="row_speed">Speed</string>
+    <string name="card_trusted">Last believed position</string>
+    <string name="row_trusted_age">Believed</string>
+    <string name="val_plus_minus">±%1$s</string>
+    <string name="val_ago">%1$s ago</string>
+    <string name="val_kmh">%1$s km/h</string>
+    <string name="unit_s">%1$s s</string>
+    <string name="unit_min_s">%1$s min %2$s s</string>
+    <string name="unit_h_min">%1$s h %2$s min</string>
+    <string name="dist_km">%1$s km</string>
+    <string name="dist_m">%1$s m</string>
+
+    <!-- Reasons -->
+    <string name="reason_teleport">Position jumped %1$s in %2$s</string>
+    <string name="reason_teleport_plain">Position jumped impossibly far</string>
+    <string name="reason_decoy">Position is in a known decoy area: %1$s</string>
+    <string name="reason_time_jump">GPS time jumped by %1$s</string>
+    <string name="reason_clock_ahead">GPS time is %1$s ahead of the phone clock</string>
+    <string name="reason_clock_behind">GPS time is %1$s behind the phone clock</string>
+    <string name="zone_lima">Lima, Peru</string>
+
+    <!-- Notifications -->
+    <string name="ch_monitor">Monitoring</string>
+    <string name="ch_alarm">Spoofing alarm</string>
+    <string name="ch_events">Spoofing ended</string>
+    <string name="notif_monitor_text">GNSS Spoof Detector is watching the GPS</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_silence">Silence</string>
+    <string name="notif_trust">GPS is right</string>
+    <string name="notif_ended_title">GPS spoofing ended</string>
+    <string name="notif_ended_text">Lasted %1$s</string>
+    <string name="test_title">Alarm test</string>
+    <string name="test_text">This is how a spoofing alarm looks and sounds.</string>
+    <string name="btn_stop_test">Stop</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_title">GPS SPOOFING</string>
+    <string name="alarm_subtitle">Do not trust the position this phone shows.</string>
+    <string name="btn_open_app">Open GNSS Spoof Detector</string>
+
+    <!-- Permissions -->
+    <string name="perm_location_title">Location permission refused</string>
+    <string name="perm_location_text">The app needs the precise location to check the GPS. Allow it in the app\'s settings.</string>
+    <string name="perm_notif_title">Notifications are off</string>
+    <string name="perm_notif_text">Without notifications the alarm cannot show while the app is in the background.</string>
+    <string name="perm_fsi_title">Full-screen alarm is not allowed</string>
+    <string name="perm_fsi_text">Allow full-screen notifications so the alarm shows over the lock screen.</string>
+    <string name="btn_allow">Allow</string>
+    <string name="btn_open_settings">Open settings</string>
+
+    <!-- History -->
+    <string name="history_empty">No spoofing detected yet</string>
+    <string name="history_empty_hint">Events appear here when the alarm fires.</string>
+    <plurals name="history_count">
+        <item quantity="one">%1$d event</item>
+        <item quantity="other">%1$d events</item>
+    </plurals>
+    <string name="history_ongoing">going on</string>
+    <string name="history_lasted">lasted %1$s</string>
+    <string name="history_false_alarm">Marked as a false alarm</string>
+    <string name="history_silenced">Silenced after %1$s</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_share">Share</string>
+    <string name="clear_confirm_title">Clear the history?</string>
+    <string name="clear_confirm_text">All recorded events are deleted. This cannot be undone.</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="share_title">GNSS Spoof Detector history</string>
+
+    <!-- Settings -->
+    <string name="set_checks">Checks</string>
+    <string name="set_rule_teleport">Teleport</string>
+    <string name="set_rule_teleport_hint">The position jumps farther than anything can travel: faster than 360 km/h, or faster than an airliner after a long gap.</string>
+    <string name="set_rule_decoy">Known decoy areas</string>
+    <string name="set_rule_decoy_hint">The position is where spoofers send receivers: Lima, Peru. Switch it off if you really are there.</string>
+    <string name="set_rule_time">GPS time</string>
+    <string name="set_rule_time_hint">The receiver\'s time jumps, or is more than 10 minutes off the phone clock.</string>
+    <string name="set_alarm">Alarm</string>
+    <string name="set_sound">Sound</string>
+    <string name="set_sound_hint">The phone\'s alarm tone at alarm volume, also in silent mode.</string>
+    <string name="set_vibrate">Vibration</string>
+    <string name="set_silence_after">Stop ringing after</string>
+    <string name="opt_min">%1$d min</string>
+    <string name="opt_never">Never</string>
+    <string name="set_test">Test alarm</string>
+    <string name="set_test_hint">Switch monitoring on to test the alarm.</string>
+    <string name="set_monitoring">Monitoring</string>
+    <string name="set_interval">Check the GPS every</string>
+    <string name="opt_s">%1$d s</string>
+    <string name="set_interval_hint">A longer interval saves battery; the alarm then comes later.</string>
+    <string name="set_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_privacy">The app works from the GPS receiver alone: no internet, no mobile network. It has no internet permission, and it never stores a position: the history keeps times, reasons and jump distances only.</string>
+    <string name="about_license">Free software under GPL-3.0. The checks come from Star Nav.</string>
+</resources>

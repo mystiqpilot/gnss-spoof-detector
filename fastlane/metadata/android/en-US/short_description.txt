@@ -1,0 +1,1 @@
+A loud alarm when your phone's GPS is spoofed. Offline, with a history.
