@@ -1,0 +1,1 @@
+New Timeline page: the last 24 hours on a 24-hour dial or on a line, showing when the GPS was spoofed and when the app was watching it. Optional statistics show which time of day is spoofed most, in quarters of an hour over the last 30 days. For them the app now keeps the times it was watching the GPS: times only, no coordinates.

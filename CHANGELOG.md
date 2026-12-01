@@ -6,6 +6,8 @@ All notable changes to this project are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-01
+
 ### Added
 - A Timeline page, the fourth tab: the last 24 hours as a picture, where the GPS was spoofed and where the app was
   watching it. Two views: a 24-hour dial with a hand at the present moment, and a line from 00 to 24.
