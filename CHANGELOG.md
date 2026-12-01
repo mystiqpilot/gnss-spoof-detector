@@ -6,6 +6,20 @@ All notable changes to this project are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+- A Timeline page, the fourth tab: the last 24 hours as a picture, where the GPS was spoofed and where the app was
+  watching it. Two views: a 24-hour dial with a hand at the present moment, and a line from 00 to 24.
+- Optional statistics on that page: which time of day is spoofed most. For each quarter of an hour of the day it
+  shows the share of the watched time in which the GPS was spoofed, over the last 30 days, and names the most
+  spoofed time in words.
+
+### Changed
+- Clearing the history also clears the Timeline's watched time, so its statistics start afresh.
+
+### Privacy
+- For the statistics the app now keeps the times it was watching the GPS (start and end of each stretch, the last
+  35 days). Times only, no coordinates.
+
 ## [0.1.0] - 2026-11-30
 
 First release.

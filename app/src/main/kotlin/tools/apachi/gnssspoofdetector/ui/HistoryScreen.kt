@@ -35,6 +35,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import tools.apachi.gnssspoofdetector.HistoryStore
 import tools.apachi.gnssspoofdetector.R
+import tools.apachi.gnssspoofdetector.WatchStore
 import tools.apachi.gnssspoofdetector.core.SpoofEvent
 import java.text.DateFormat
 import java.util.Date
@@ -118,6 +119,8 @@ fun HistoryScreen() {
                 TextButton(
                     onClick = {
                         store.clear()
+                        // the statistics of the Timeline page start afresh with the history
+                        WatchStore.get(ctx).clear()
                         confirmClear = false
                     },
                     colors = ButtonDefaults.textButtonColors(contentColor = LocalStateColors.current.bad),

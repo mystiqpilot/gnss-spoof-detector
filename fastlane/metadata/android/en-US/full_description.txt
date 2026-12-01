@@ -4,12 +4,13 @@ What it does
 • Three checks, each with a switch: Teleport (the position jumps faster than 360 km/h, or faster than an airliner after a long gap), Known decoy areas (Lima, Peru) and GPS time (the receiver's time jumps, or is more than 10 minutes off the phone clock).
 • A loud alarm: the phone's alarm tone at alarm volume, also in silent mode, vibration and a full-screen alarm over the lock screen.
 • "GPS is right now" closes a false alarm and makes the current position the reference.
+• A timeline of the last 24 hours, as a 24-hour dial or a line, with optional statistics that show which time of day is spoofed most.
 • A history of detections: start, duration, the checks that objected and the jump distance. It can be shared as text.
 • Next to a mock location app, the checks read the receiver's own NMEA sentences, on phones that let them through.
 • Light and dark theme, English and Ukrainian.
 
 Privacy
-The app works from the GPS receiver alone: no internet, no mobile network. It has no internet permission, so nothing can leave the phone. Positions are held in memory only and never stored: the history keeps times, checks and jump distances, no coordinates.
+The app works from the GPS receiver alone: no internet, no mobile network. It has no internet permission, so nothing can leave the phone. Positions are held in memory only and never stored: the history keeps times, checks and jump distances, the timeline keeps the times the app was watching the GPS; no coordinates.
 
 Limits
 Use it as an aid, not as proof that the GPS is right. A spoofer that drags the position away slowly is not detected, and jamming (no position at all) raises no alarm.

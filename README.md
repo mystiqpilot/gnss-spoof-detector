@@ -14,7 +14,7 @@ internet permission, and it never stores a position.
 
 ## What it does
 
-Three pages in the bottom bar: Status, History and Settings.
+Four pages in the bottom bar: Status, Timeline, History and Settings.
 
 - **Checks.** Each one has a switch in Settings.
 
@@ -28,6 +28,9 @@ Three pages in the bottom bar: Status, History and Settings.
   over the lock screen, until you silence it or for the time set in Settings. "Test alarm" shows what it looks
   and sounds like.
 - **"GPS is right now".** Closes an event as a false alarm and makes the current position the reference.
+- **Timeline.** The last 24 hours as a picture, on a 24-hour dial or on a line: when the GPS was spoofed and when
+  the app was watching it. Optional statistics show which time of day is spoofed most: for each quarter of an
+  hour, the share of the watched time in which the GPS was spoofed, over the last 30 days.
 - **History.** For each event: start, duration, the checks that objected, the jump distance and how long the
   jump took. No coordinates. Share it as text, delete single events or clear it.
 - **Next to a mock location app.** When another app replaces the phone's GPS (Star Nav, for one), the checks
@@ -53,7 +56,7 @@ is lost).
 
 No internet permission, so nothing can leave the phone: no accounts, analytics, ads or crash reporting.
 Positions are held in memory only while monitoring runs and are never written to storage; the history keeps
-times, the checks that objected and jump distances. "Open in maps" hands the position on screen to a maps app
+times, the checks that objected and jump distances, and the Timeline keeps the times the app was watching the GPS. "Open in maps" hands the position on screen to a maps app
 only when you tap it. Details: [PRIVACY.md](PRIVACY.md).
 
 ## Limits
@@ -85,8 +88,8 @@ the repository root (never commit it) or the variables `GSD_STORE_FILE`, `GSD_ST
 
 | Module | What |
 |---|---|
-| `core/` | Plain Kotlin/JVM: the detector, the history, the NMEA reader; unit tests |
-| `app/` | The Android app (Jetpack Compose): the monitoring service, the alarm, the three pages |
+| `core/` | Plain Kotlin/JVM: the detector, the history, the timeline and its statistics, the NMEA reader; unit tests |
+| `app/` | The Android app (Jetpack Compose): the monitoring service, the alarm, the four pages |
 
 ## Translations
 

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="nav_status">Стан</string>
+    <string name="nav_timeline">Хронологія</string>
     <string name="nav_history">Історія</string>
     <string name="nav_settings">Параметри</string>
 
@@ -90,10 +91,33 @@
     <string name="btn_clear">Очистити</string>
     <string name="btn_share">Поділитися</string>
     <string name="clear_confirm_title">Очистити історію?</string>
-    <string name="clear_confirm_text">Усі записані події буде видалено. Це неможливо скасувати.</string>
+    <string name="clear_confirm_text">Усі записані події та час спостереження для хронології буде видалено. Це неможливо скасувати.</string>
     <string name="btn_cancel">Скасувати</string>
     <string name="share_title">Історія GNSS Spoof Detector</string>
 
+    <string name="tl_title">Останні 24 години</string>
+    <string name="tl_circular">Круговий</string>
+    <string name="tl_linear">Лінійний</string>
+    <string name="tl_none">За останні 24 години підміни не було.</string>
+    <plurals name="tl_events">
+        <item quantity="one">%1$d подія підміни, разом %2$s.</item>
+        <item quantity="few">%1$d події підміни, разом %2$s.</item>
+        <item quantity="many">%1$d подій підміни, разом %2$s.</item>
+        <item quantity="other">%1$d події підміни, разом %2$s.</item>
+    </plurals>
+    <string name="tl_watched">Застосунок стежив за GPS %1$s із них.</string>
+    <string name="tl_not_watched">У цей час застосунок за GPS не стежив.</string>
+    <string name="tl_legend_spoofed">Підміна</string>
+    <string name="tl_legend_watched">Спостереження</string>
+    <string name="tl_legend_usual">Звична частка, 30 діб</string>
+    <string name="tl_stats">Статистика</string>
+    <string name="tl_stats_switch">Показувати час, коли підміняють найчастіше</string>
+    <string name="tl_stats_hint">Для кожної чверті години доби: частка часу спостереження, коли GPS підміняли, за останні 30 діб.</string>
+    <string name="tl_peak">Найчастіше підміняють з %1$s до %2$s: %3$s часу спостереження.</string>
+    <string name="tl_peak_all_day">Підміняють цілодобово: %1$s часу спостереження.</string>
+    <string name="tl_stats_clean">За час спостереження в останні 30 діб підміни не було.</string>
+    <string name="tl_stats_few">Ще замало часу спостереження. Не вимикайте спостереження, і картина заповниться.</string>
+    <string name="tl_stats_basis">На основі %1$s спостереження.</string>
     <string name="set_checks">Перевірки</string>
     <string name="set_rule_teleport">Телепорт</string>
     <string name="set_rule_teleport_hint">Позиція стрибає далі, ніж можливо проїхати: швидше за 360 км/год або швидше за авіалайнер після довгої перерви.</string>
@@ -116,6 +140,6 @@
     <string name="set_interval_hint">Довший інтервал заощаджує заряд; тривога тоді надходить пізніше.</string>
     <string name="set_about">Про застосунок</string>
     <string name="about_version">Версія %1$s</string>
-    <string name="about_privacy">Застосунок працює лише з приймачем GPS: без інтернету й без мобільної мережі. Він не має дозволу на інтернет і ніколи не зберігає позицію: в історії лише час, причини та відстані стрибків.</string>
+    <string name="about_privacy">Застосунок працює лише з приймачем GPS: без інтернету й без мобільної мережі. Він не має дозволу на інтернет і ніколи не зберігає позицію: в історії лише час, причини та відстані стрибків, у хронології — час, коли застосунок стежив за GPS.</string>
     <string name="about_license">Вільне програмне забезпечення за ліцензією GPL-3.0. Перевірки взято зі Star Nav.</string>
 </resources>

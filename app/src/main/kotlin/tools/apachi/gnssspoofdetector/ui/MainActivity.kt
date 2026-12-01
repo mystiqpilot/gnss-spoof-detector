@@ -49,6 +49,7 @@ private class Page(val label: Int, val icon: Int)
 
 private val PAGES = listOf(
     Page(R.string.nav_status, R.drawable.ic_nav_status),
+    Page(R.string.nav_timeline, R.drawable.ic_nav_timeline),
     Page(R.string.nav_history, R.drawable.ic_nav_history),
     Page(R.string.nav_settings, R.drawable.ic_nav_settings),
 )
@@ -74,7 +75,8 @@ private fun AppRoot() {
         Box(Modifier.fillMaxSize().padding(pad)) {
             when (page) {
                 0 -> StatusScreen()
-                1 -> HistoryScreen()
+                1 -> TimelineScreen()
+                2 -> HistoryScreen()
                 else -> SettingsScreen()
             }
         }

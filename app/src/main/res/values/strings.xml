@@ -3,6 +3,7 @@
     <string name="app_name" translatable="false">GNSS Spoof Detector</string>
 
     <string name="nav_status">Status</string>
+    <string name="nav_timeline">Timeline</string>
     <string name="nav_history">History</string>
     <string name="nav_settings">Settings</string>
 
@@ -97,9 +98,32 @@
     <string name="btn_clear">Clear</string>
     <string name="btn_share">Share</string>
     <string name="clear_confirm_title">Clear the history?</string>
-    <string name="clear_confirm_text">All recorded events are deleted. This cannot be undone.</string>
+    <string name="clear_confirm_text">All recorded events and the Timeline\'s watched time are deleted. This cannot be undone.</string>
     <string name="btn_cancel">Cancel</string>
     <string name="share_title">GNSS Spoof Detector history</string>
+
+    <!-- Timeline -->
+    <string name="tl_title">Last 24 hours</string>
+    <string name="tl_circular">Circular</string>
+    <string name="tl_linear">Linear</string>
+    <string name="tl_none">No spoofing in the last 24 hours.</string>
+    <plurals name="tl_events">
+        <item quantity="one">%1$d spoofing event, %2$s in all.</item>
+        <item quantity="other">%1$d spoofing events, %2$s in all.</item>
+    </plurals>
+    <string name="tl_watched">The app watched the GPS for %1$s of them.</string>
+    <string name="tl_not_watched">The app did not watch the GPS in this time.</string>
+    <string name="tl_legend_spoofed">Spoofed</string>
+    <string name="tl_legend_watched">Watched</string>
+    <string name="tl_legend_usual">Usual share, 30 days</string>
+    <string name="tl_stats">Statistics</string>
+    <string name="tl_stats_switch">Show the most spoofed time</string>
+    <string name="tl_stats_hint">For each quarter of an hour of the day: the share of the watched time in which the GPS was spoofed, over the last 30 days.</string>
+    <string name="tl_peak">Spoofed most often from %1$s to %2$s: %3$s of the watched time.</string>
+    <string name="tl_peak_all_day">Spoofed around the clock: %1$s of the watched time.</string>
+    <string name="tl_stats_clean">No spoofing in the watched time of the last 30 days.</string>
+    <string name="tl_stats_few">Not enough watched time yet. Keep monitoring on and the picture fills in.</string>
+    <string name="tl_stats_basis">Based on %1$s of watched time.</string>
 
     <!-- Settings -->
     <string name="set_checks">Checks</string>
@@ -124,6 +148,6 @@
     <string name="set_interval_hint">A longer interval saves battery; the alarm then comes later.</string>
     <string name="set_about">About</string>
     <string name="about_version">Version %1$s</string>
-    <string name="about_privacy">The app works from the GPS receiver alone: no internet, no mobile network. It has no internet permission, and it never stores a position: the history keeps times, reasons and jump distances only.</string>
+    <string name="about_privacy">The app works from the GPS receiver alone: no internet, no mobile network. It has no internet permission, and it never stores a position: the history keeps times, reasons and jump distances, the Timeline the times the app was watching the GPS.</string>
     <string name="about_license">Free software under GPL-3.0. The checks come from Star Nav.</string>
 </resources>

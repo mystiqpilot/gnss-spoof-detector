@@ -44,7 +44,7 @@ import tools.apachi.gnssspoofdetector.ui.Texts
  * internet), keeps the history through [EventTracker] and raises the alarm (sound, vibration, a full-screen notification) when an
  * event starts. The verdict is asked for at every fix and once a second (for what only time changes: a fix going
  * stale, the ringing running out). Positions stay in memory: nothing here writes one to the preferences, the
- * history or a log. Everything runs on the main thread: the callbacks, the ticker and the commands.
+ * history, the watch record ([WatchStore]: times only) or a log. Everything runs on the main thread: the callbacks, the ticker and the commands.
  */
 class MonitorService : Service() {
     private val handler = Handler(Looper.getMainLooper())
@@ -53,6 +53,7 @@ class MonitorService : Service() {
     private lateinit var nm: NotificationManager
     private lateinit var settings: Settings
     private lateinit var history: HistoryStore
+    private lateinit var watch: WatchStore
     private lateinit var player: AlarmPlayer
 
     private var running = false
@@ -93,6 +94,7 @@ class MonitorService : Service() {
         nm = getSystemService(NotificationManager::class.java)
         settings = Settings.get(this)
         history = HistoryStore.get(this)
+        watch = WatchStore.get(this)
         player = AlarmPlayer(this)
         createChannels()
     }
@@ -259,6 +261,8 @@ class MonitorService : Service() {
         }
         val v = detector.verdict(now)
         onChange(tracker.update(v, now, wall), v)
+        // The time the checks could judge the GPS: what the Timeline page's statistics divide by.
+        if (v.state == GpsState.OK || v.state == GpsState.SPOOFED) watch.touch(wall)
 
         if (test && now >= testUntilNs) endTest()
         if (player.ringing && !test && prefs.silenceAfterMin > 0 && now - ringSinceNs >= prefs.silenceAfterMin * 60_000_000_000L) {

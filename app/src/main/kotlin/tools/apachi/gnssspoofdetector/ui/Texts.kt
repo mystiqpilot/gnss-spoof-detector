@@ -31,6 +31,19 @@ object Texts {
         }
     }
 
+    /** A share as "38 %", the number and the sign kept together by a no-break space; under one percent, but not nothing, "<1 %". */
+    fun percent(share: Double): String = when {
+        share <= 0.0 -> "0\u00A0%"
+        share < 0.01 -> "<1\u00A0%"
+        else -> (share * 100).roundToLong().toString() + "\u00A0%"
+    }
+
+    /** A quarter-hour slot of the day as the time it starts: slot 86 is "21:30". */
+    fun slotTime(slot: Int, minutesPerSlot: Int): String {
+        val minutes = slot * minutesPerSlot
+        return String.format(Locale.ROOT, "%02d:%02d", minutes / 60 % 24, minutes % 60)
+    }
+
     fun latLon(lat: Double, lon: Double): String = String.format(Locale.ROOT, "%.5f, %.5f", lat, lon)
 
     fun zoneName(res: Resources, id: String): String = when (id) {

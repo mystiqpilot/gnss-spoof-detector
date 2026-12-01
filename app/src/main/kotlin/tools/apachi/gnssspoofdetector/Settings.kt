@@ -19,6 +19,10 @@ data class Prefs(
     val silenceAfterMin: Int = 2,
     /** Seconds between GPS fixes asked of Android. */
     val intervalS: Int = 1,
+    /** The Timeline page draws the day as a dial (else as a line). */
+    val timelineCircular: Boolean = true,
+    /** The Timeline page shows which time of day is spoofed most. */
+    val timelineStats: Boolean = false,
 ) {
     fun detectorConfig(): DetectorConfig = DetectorConfig(
         teleport = ruleTeleport,
@@ -50,6 +54,8 @@ class Settings private constructor(ctx: Context) {
             vibrate = prefs.getBoolean("vibrate", d.vibrate),
             silenceAfterMin = prefs.getInt("silence_after_min", d.silenceAfterMin).takeIf { it in Prefs.SILENCE_AFTER } ?: d.silenceAfterMin,
             intervalS = prefs.getInt("interval_s", d.intervalS).takeIf { it in Prefs.INTERVALS } ?: d.intervalS,
+            timelineCircular = prefs.getBoolean("timeline_circular", d.timelineCircular),
+            timelineStats = prefs.getBoolean("timeline_stats", d.timelineStats),
         )
     }
 
@@ -66,6 +72,8 @@ class Settings private constructor(ctx: Context) {
             .putBoolean("vibrate", v.vibrate)
             .putInt("silence_after_min", v.silenceAfterMin)
             .putInt("interval_s", v.intervalS)
+            .putBoolean("timeline_circular", v.timelineCircular)
+            .putBoolean("timeline_stats", v.timelineStats)
             .apply()
         state.value = v
     }
